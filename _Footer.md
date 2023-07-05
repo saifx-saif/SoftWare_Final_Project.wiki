@@ -17,7 +17,7 @@ Roll: 1907049 | ([Deya049](https://github.com/LamisaDeya))
 # Important Links
 
 * UML Diagram
-* 
+* [MockUp Design](https://github.com/saifx-saif/SoftWare_Final_Project/blob/main/Screenshot%202023-07-06%20011906.png)
 * Javadoc
 
 # Final Project Video
