@@ -14,25 +14,26 @@ Roll: 1907046 | ([Saif046](https://github.com/saifx-saif))
 <br>
 Roll: 1907049 | ([Deya049](https://github.com/LamisaDeya))
 
-== Contribution List ==
-* Lamisa Bintee Mizan Deya(1907049)
-** Splash screen design
-** Update feature implementation
-** App design
-** Unit test development
-** Wiki design
-** UML design
-** Mockup design
+# Contribution List
+
+### Lamisa Bintee Mizan Deya(1907049)
+* Splash screen design
+* Update feature implementation
+* App design
+* Unit test development
+* Wiki design
+* UML design
+* Mockup design
 
 
-* Asfaq Mahmud Saif (1907046)
-** Login feature implementation
-** Sign up feature implementation
-** OTP verification logic
-** ADD data into firebase realtime database
-** Delete functionality implementation
-** UI test development
-**Javadoc generation
+### Asfaq Mahmud Saif (1907046)
+* Login feature implementation
+* Sign up feature implementation
+* OTP verification logic
+* ADD data into firebase realtime database
+* Delete functionality implementation
+* UI test development
+* Javadoc generation
 
 
 
