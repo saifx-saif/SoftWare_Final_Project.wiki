@@ -21,8 +21,8 @@ Roll: 1907049 | ([Deya049](https://github.com/LamisaDeya))
 * Javadoc
 
 # Final Project Video
-* 'CardiacRecorder' final demo
-# Testing Video (Unit, Intent Testing, and Continuous Integration)
-* [Unit Testing](https://github.com/saifx-saif/SoftWare_Final_Project/blob/main/Unit%20Test.mp4)
-* Intent Testing
+[Cardiac Recorder Final Demo](https://youtu.be/Sw86uBcKnoc)
+* # Testing Video (Unit, Intent Testing, and Continuous Integration)
+* [Unit Testing](https://youtu.be/J48aRt_9e20)
+* [Intent Testing](https://youtube.com/shorts/FKz6ICv-GQc?feature=share3)
 * Continuous Integration
