@@ -41,7 +41,7 @@ Roll: 1907049 | ([Deya049](https://github.com/LamisaDeya))
 
 * [UML Diagram](https://github.com/saifx-saif/SoftWare_Final_Project/blob/main/Screenshot%202023-07-06%20080836.png)
 * [MockUp Design](https://github.com/saifx-saif/SoftWare_Final_Project/blob/main/Screenshot%202023-07-06%20011906.png)
-* Javadoc
+* [JavaDoc](https://github.com/saifx-saif/SoftWare_Final_Project/blob/main/index.html)
 
 # Final Project Video
 [Cardiac Recorder Final Demo](https://youtu.be/Sw86uBcKnoc)
