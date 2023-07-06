@@ -23,6 +23,6 @@ Roll: 1907049 | ([Deya049](https://github.com/LamisaDeya))
 # Final Project Video
 * 'CardiacRecorder' final demo
 # Testing Video (Unit, Intent Testing, and Continuous Integration)
-* [Unit Testing](https://github.com/saifx-saif/SoftWare_Final_Project/blob/main/Screenshot%202023-07-06%20011906.png)
+* [Unit Testing](https://github.com/saifx-saif/SoftWare_Final_Project/blob/main/Unit%20Test.mp4)
 * Intent Testing
 * Continuous Integration
